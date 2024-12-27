@@ -47,9 +47,4 @@ If you encounter any errors, check if the required packages are installed and lo
 
 ---
 
-## ✅ Next Steps
-- [[Using ggrelated](https://chatgpt.com/c/676f016a-a34c-800c-b435-a5fdb9f1d07f#)](#)
-- [[Examples and Visualizations](https://chatgpt.com/c/676f016a-a34c-800c-b435-a5fdb9f1d07f#)](#)
-- [[Troubleshooting](https://chatgpt.com/c/676f016a-a34c-800c-b435-a5fdb9f1d07f#)](#)
-
 Happy plotting! 🚀
