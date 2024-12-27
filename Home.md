@@ -23,12 +23,4 @@ This tool leverages the power of the `related` package (Pew et al. 2015) and `gg
 
 ---
 
-## 🔗 Quick Links
-- [[Installation and Setup](https://chatgpt.com/c/676f016a-a34c-800c-b435-a5fdb9f1d07f#)](#)
-- [[Using ggrelated](https://chatgpt.com/c/676f016a-a34c-800c-b435-a5fdb9f1d07f#)](#)
-- [[Examples and Visualizations](https://chatgpt.com/c/676f016a-a34c-800c-b435-a5fdb9f1d07f#)](#)
-- [[FAQ](https://chatgpt.com/c/676f016a-a34c-800c-b435-a5fdb9f1d07f#)](#)
-- [[Contributing to the Project](https://chatgpt.com/c/676f016a-a34c-800c-b435-a5fdb9f1d07f#)](#)
-
-
 Thank you for your interest in `ggrelated`! Let's explore genetic relatedness together! 🎉
